@@ -1,0 +1,34 @@
+table,column,description
+studies,paper_id,Stable VaData study identifier (P###); links findings to studies
+studies,title,Article title
+studies,authors,Author list
+studies,year,Publication year
+studies,journal,Journal
+studies,doi,Digital Object Identifier
+studies,pmid,PubMed identifier (blank if not indexed)
+studies,scope_class,Scope class(es): A VaD patients; B1/B2 VaD model rat/mouse; C1/C2 hypoperfusion model rat/mouse; D VaD subtype; E comorbid VaD model; F VCI spectrum; G differential diagnosis; H bioinformatics; I VaD as background; J1/J2 in vitro human/animal cells
+studies,core_vad,Yes if the study belongs to the core VaD set (classes A to C)
+studies,study_design,"Wet-lab, clinical or dry-lab design"
+studies,model,Disease model or cohort
+studies,n_findings,Number of curated findings from the study
+findings,finding_id,Stable finding identifier (F###)
+findings,paper_id,Study the finding comes from (see studies table)
+findings,mirna_as_reported,miRNA name exactly as written in the paper
+findings,mirna_clean,Standardized miRNA name
+findings,mirbase_suggested,"Species-prefixed miRBase name (hsa-, rno-, mmu-)"
+findings,arm_resolved,Yes if the -3p/-5p arm is known
+findings,study_species,"Species studied (Human, Rat, Mouse, Cells Human, Cells Rat)"
+findings,conservation_note,"Species in which the mature miRNA is conserved, kept separate from study species"
+findings,scope_class,Scope class of the finding (see studies.scope_class)
+findings,core_vad,Yes if the finding belongs to the core VaD set
+findings,model_context,"Model or cohort (e.g. 2VO, BCCAO, patients)"
+findings,sample_type,"Tissue or fluid sampled (serum, plasma, CSF, hippocampus, cortex, exosomes)"
+findings,direction,"Change versus disease controls: Up, Down, No change, Mixed or Not reported"
+findings,comparison_or_role,"What was compared or manipulated, kept apart from direction"
+findings,target_gene,Validated or predicted target gene
+findings,study_design,"Wet-lab, clinical or dry-lab design"
+findings,detection_method,"qRT-PCR, microarray, small RNA-seq, TaqMan array, etc."
+findings,validation_level,Target validation and/or functional manipulation performed
+findings,evidence_tier,0 in silico; 1 expression only; 2 expression + target or function; 3 expression + target + function
+findings,evidence_type,Measured in the study; Dataset re-analysis / in silico; ML model feature
+findings,proof_chunk,Supporting sentence quoted from the paper

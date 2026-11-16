@@ -1,0 +1,15 @@
+# ALLOWLIST: this repository publishes ONLY the files listed below.
+# Anything else (backend code, databases, workbooks, notes, .env) is ignored automatically.
+*
+!.gitignore
+!.nojekyll
+!index.html
+!README.md
+!CITATION.cff
+!LICENSE
+!downloads/
+!downloads/VaData_findings.csv
+!downloads/VaData_studies.csv
+!downloads/VaData.xlsx
+!downloads/VaData_data_dictionary.csv
+!downloads/SHA256SUMS.txt

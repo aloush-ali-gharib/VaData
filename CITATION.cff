@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use VaData, please cite it as below and state the release you used."
+title: "VaData: a manually curated, species-resolved database of microRNAs in vascular dementia and chronic cerebral hypoperfusion"
+type: dataset
+version: "Release 1"
+date-released: 2026-11-16
+url: "https://aloush-ali-gharib.github.io/VaData/"
+authors:
+  - family-names: "Gharib"
+    given-names: "Ali Gharib"
+    affiliation: "Department of Computational Sciences, Central University of Punjab"
+  - family-names: "Sharma"
+    given-names: "Arti"
+    affiliation: "Department of Computational Sciences, Central University of Punjab"
+keywords:
+  - vascular dementia
+  - microRNA
+  - chronic cerebral hypoperfusion
+  - database
+  - manual curation
