@@ -11,11 +11,14 @@ studies,core_vad,Yes if the study belongs to the core VaD set (classes A to C)
 studies,study_design,"Wet-lab, clinical or dry-lab design"
 studies,model,Disease model or cohort
 studies,n_findings,Number of curated findings from the study
+studies,pubmed_url,Link to the PubMed record (blank if not indexed)
 findings,finding_id,Stable finding identifier (F###)
 findings,paper_id,Study the finding comes from (see studies table)
 findings,mirna_as_reported,miRNA name exactly as written in the paper
 findings,mirna_clean,Standardized miRNA name
 findings,mirbase_suggested,"Species-prefixed miRBase name (hsa-, rno-, mmu-)"
+findings,mirbase_accession,miRBase MIMAT accession(s) from the current miRBase release (downloaded 18 Nov 2026); both arms listed when the arm is unknown
+findings,mirbase_match,"How the accession was matched: exact, arm not reported, renamed in current release, or not in the current release"
 findings,arm_resolved,Yes if the -3p/-5p arm is known
 findings,study_species,"Species studied (Human, Rat, Mouse, Cells Human, Cells Rat)"
 findings,conservation_note,"Species in which the mature miRNA is conserved, kept separate from study species"
