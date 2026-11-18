@@ -3,12 +3,19 @@ message: "If you use VaData, please cite it as below and state the release you u
 title: "VaData: a manually curated, species-resolved database of microRNAs in vascular dementia and chronic cerebral hypoperfusion"
 type: dataset
 version: "Release 1"
-date-released: 2026-11-16
+date-released: 2026-11-18
+license: CC-BY-4.0
 url: "https://aloush-ali-gharib.github.io/VaData/"
 authors:
   - family-names: "Gharib"
     given-names: "Ali Gharib"
     affiliation: "Department of Computational Sciences, Central University of Punjab"
+  - family-names: "Hamwi"
+    given-names: "Anji Ayman"
+    affiliation: "Department of Computer Science and Technology, Central University of Punjab"
+  - family-names: "Parkash"
+    given-names: "Jyoti"
+    affiliation: "Department of Zoology, Central University of Punjab"
   - family-names: "Sharma"
     given-names: "Arti"
     affiliation: "Department of Computational Sciences, Central University of Punjab"

@@ -28,7 +28,7 @@ A machine-readable citation is in [`CITATION.cff`](CITATION.cff).
 
 ## Licence
 
-See [`LICENSE`](LICENSE).
+Data and website are released under the Creative Commons Attribution 4.0 International licence (CC BY 4.0). See [`LICENSE`](LICENSE).
 
 ## Contact
 
