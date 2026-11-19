@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use VaData, please cite it as below and state the release you used."
-title: "VaData: a manually curated, species-resolved database of microRNAs in vascular dementia and chronic cerebral hypoperfusion"
+title: "VaData: a finding-level, manually curated database of microRNAs in vascular dementia and chronic cerebral hypoperfusion"
 type: dataset
 version: "Release 1"
 date-released: 2026-11-18

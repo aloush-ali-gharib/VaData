@@ -1,6 +1,6 @@
 # VaData
 
-A manually curated, species-resolved database of microRNA findings in vascular dementia (VaD), its animal models (2VO, BCCAO, BCAS, multiple microinfarction) and the wider vascular cognitive impairment spectrum.
+A finding-level, manually curated database of microRNAs in vascular dementia (VaD), its animal models (2VO, BCCAO, BCAS, multiple microinfarction) and the wider vascular cognitive impairment spectrum.
 
 **Explore the database:** https://aloush-ali-gharib.github.io/VaData/
 
@@ -22,7 +22,7 @@ Each record is one *finding*: one miRNA, in one species and sample, in one compa
 
 ## How to cite
 
-Gharib AG, et al. VaData: a manually curated, species-resolved database of microRNAs in vascular dementia and chronic cerebral hypoperfusion. Manuscript in preparation, 2026. Please also state the release you used (Release 1).
+Gharib AG, et al. VaData: a finding-level, manually curated database of microRNAs in vascular dementia and chronic cerebral hypoperfusion. Manuscript in preparation, 2026. Please also state the release you used (Release 1).
 
 A machine-readable citation is in [`CITATION.cff`](CITATION.cff).
 
