@@ -8,21 +8,21 @@ Each record is one *finding*: one miRNA, in one species and sample, in one compa
 
 ## Release
 
-**Release 1, 16 November 2026**: 72 included studies, 262 findings, 207 distinct miRNA names. Literature search: PubMed, 16 October 2026.
+**Release 1, 19 November 2026**: 70 included studies, 254 findings, 205 distinct miRNA names. Literature search: PubMed, 16 October 2026.
 
 ## Download
 
 | File | Content |
 |---|---|
-| [`downloads/VaData_findings.csv`](downloads/VaData_findings.csv) | 262 curated findings |
-| [`downloads/VaData_studies.csv`](downloads/VaData_studies.csv) | 72 included studies with DOI and PMID; joins to findings by `paper_id` |
+| [`downloads/VaData_findings.csv`](downloads/VaData_findings.csv) | 254 curated findings |
+| [`downloads/VaData_studies.csv`](downloads/VaData_studies.csv) | 70 included studies with DOI and PMID; joins to findings by `paper_id` |
 | [`downloads/VaData.xlsx`](downloads/VaData.xlsx) | Both tables and the data dictionary in one workbook |
 | [`downloads/VaData_data_dictionary.csv`](downloads/VaData_data_dictionary.csv) | Description of every column |
 | [`downloads/SHA256SUMS.txt`](downloads/SHA256SUMS.txt) | Checksums to verify the downloads |
 
 ## How to cite
 
-Gharib AG, et al. VaData: a finding-level, manually curated database of microRNAs in vascular dementia and chronic cerebral hypoperfusion. Manuscript in preparation, 2026. Please also state the release you used (Release 1).
+Gharib Gharib A, et al. VaData: a finding-level, manually curated database of microRNAs in vascular dementia and chronic cerebral hypoperfusion. Manuscript in preparation, 2026. Please also state the release you used (Release 1).
 
 A machine-readable citation is in [`CITATION.cff`](CITATION.cff).
 
