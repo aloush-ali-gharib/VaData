@@ -32,6 +32,6 @@ findings,target_gene,Validated or predicted target gene
 findings,study_design,"Wet-lab, clinical or dry-lab design"
 findings,detection_method,"qRT-PCR, microarray, small RNA-seq, TaqMan array, etc."
 findings,validation_level,Target validation and/or functional manipulation performed
-findings,evidence_tier,0 in silico; 1 expression only; 2 expression + target or function; 3 expression + target + function
-findings,evidence_type,Measured in the study; Dataset re-analysis / in silico; ML model feature
+findings,evidence_tier,0 prediction only; 1 expression change not confirmed by qRT-PCR; 2 expression change confirmed by qRT-PCR; 3 expression + target or function; 4 expression + target + function
+findings,evidence_type,"Measured in the study (wet lab); Dataset re-analysis, ML model feature or In silico prediction (dry lab)"
 findings,proof_chunk,Supporting sentence quoted from the paper
