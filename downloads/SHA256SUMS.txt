@@ -1,5 +1,5 @@
-# VaData Release 1, 19 November 2026
+# VaData Release 1, 23 November 2026
 956e14fb925a031cbe53a5ded1c38ad7bc40b252fd58335e12a10b8b0a1e3f9e  VaData_findings.csv
 6c4d29295755dd77e1783889c6436b43c1910e2aa86ebc545a5c954ec5b57e5d  VaData_studies.csv
-0fff7f188e36b1b218967995df9e594d15f01dadd1d1baf5c7c2b95370dbd8b5  VaData.xlsx
+d7a54f5cb125c2a3c992a5787657d81793afcc12d8659a0ce57dc32ffe5e5d46  VaData.xlsx
 a1d35a48e76bfe102811b929ff076dbf5886aa6b25aedac82f25a5450809b9ff  VaData_data_dictionary.csv
