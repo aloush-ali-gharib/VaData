@@ -258,6 +258,8 @@ const P = DB.papers, F = DB.findings;
 const $ = s => document.querySelector(s);
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const fam = m => m.replace(/^(hsa|rno|mmu)-/i,'').replace(/-(3p|5p)$/i,'').replace(/\*$/,'').toLowerCase();
+// miRNA family as in the manuscript (Table 4, Figure 6): miR-29a/b/c -> miR-29, let-7a -> let-7
+const famN = m => { const s=m.toLowerCase(); if(/let-?7/.test(s)) return 'let-7'; const r=s.match(/mir-?(\d+)/); return r ? 'mir-'+r[1] : fam(m); };
 const spGroup = s => s.startsWith('Cells') ? 'Cell lines' : (['Human','Rat','Mouse'].includes(s) ? s : 'Other / unconfirmed');
 const clsCode = s => (s.split(' – ')[0]||'').trim();
 const dirKey = d => d==='Up'?'Up':d==='Down'?'Down':d==='No change'?'No':'NR';
@@ -269,7 +271,7 @@ function tierHTML(t){ if(t==='') return '<span class="note">–</span>'; const n
 
 // stats
 (function(){
-  const mirs = new Set(F.map(f=>fam(f.m)));
+  const mirs = new Set(F.map(f=>famN(f.m)));
   const sp = new Set(F.map(f=>spGroup(f.sp)).filter(s=>['Human','Rat','Mouse'].includes(s)));
   const items = [[Object.keys(P).length,'included studies'],[F.length,'curated findings'],[mirs.size,'miRNA families'],[sp.size,'species']];
   $('#stats').innerHTML = items.map(([n,l])=>`<div class="stat"><strong>${n}</strong><span>${l}</span></div>`).join('');
@@ -296,6 +298,7 @@ function filtered(){
   const qf = q ? fam(q) : '';
   const isMir = /^((hsa|rno|mmu)-)?(mir|let)-[0-9a-z]+(-[0-9]+)?(-[35]p)?\*?$/.test(q);
   const hasArm = /-(3p|5p)$/.test(q);
+  const qIsFam = /^((hsa|rno|mmu)-)?(mir-\d+|let-7)$/.test(q);
   return F.filter(f=>{
     if(sp && spGroup(f.sp)!==sp) return false;
     if(sc && clsCode(f.sc)!==sc) return false;
@@ -308,7 +311,7 @@ function filtered(){
       if(isMir){
         const bare=q.replace(/^(hsa|rno|mmu)-/,'');
         const m=f.m.toLowerCase().replace(/^(hsa|rno|mmu)-/,'');
-        if(hasArm ? m!==bare : fam(f.m)!==qf) return false;
+        if(hasArm ? m!==bare : (qIsFam ? famN(f.m)!==famN(q) : fam(f.m)!==qf)) return false;
       } else {
         const p=P[f.p]||{};
         const hay=[f.m,f.mb,f.acc,f.tg,f.mo,f.ro,f.sa,p.t,p.a,p.j,p.y,p.pmid].join(' ').toLowerCase();
@@ -380,7 +383,7 @@ function showCsv(text){ $('#csvwrap').hidden=false; const t=$('#csvout'); t.valu
 // atlas
 (function(){
   const g={};
-  F.forEach(f=>{const k=fam(f.m); (g[k]=g[k]||{k,names:new Set(),studies:new Set(),sp:new Set(),d:{Up:0,Down:0,No:0,NR:0},best:-1}); const o=g[k]; o.names.add(f.m.replace(/^(hsa|rno|mmu)-/i,'')); o.studies.add(f.p); o.sp.add(spGroup(f.sp)); o.d[dirKey(f.d)]++; if(f.ti!=='') o.best=Math.max(o.best,+f.ti);});
+  F.forEach(f=>{const k=famN(f.m); (g[k]=g[k]||{k,names:new Set(),studies:new Set(),sp:new Set(),d:{Up:0,Down:0,No:0,NR:0},best:-1}); const o=g[k]; o.names.add(f.m.replace(/^(hsa|rno|mmu)-/i,'')); o.studies.add(f.p); o.sp.add(spGroup(f.sp)); o.d[dirKey(f.d)]++; if(f.ti!=='') o.best=Math.max(o.best,+f.ti);});
   const list=Object.values(g).sort((a,b)=>b.studies.size-a.studies.size||a.k.localeCompare(b.k,undefined,{numeric:true}));
   $('#atlas').innerHTML=list.map(o=>{
     const label=o.k.replace(/^mir/,'miR').replace(/^let/,'let');
