@@ -3,7 +3,7 @@ message: "If you use VaData, please cite it as below and state the release you u
 title: "VaData: a finding-level, manually curated database of microRNAs in vascular dementia and chronic cerebral hypoperfusion"
 type: dataset
 version: "Release 1"
-date-released: 2026-11-18
+date-released: 2026-11-23
 license: CC-BY-4.0
 url: "https://aloush-ali-gharib.github.io/VaData/"
 authors:
